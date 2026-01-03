@@ -82,7 +82,7 @@ This application includes two roles with separate capabilities: **User** and **A
 
 # 👨‍💻 Author
 
-**Shubh Mishra**  
-📧 Email: **shubhm8335@gmail.com**
+**Bhupendra Singh**  
+📧 Email: **ibhupendra12345@gmail.com**
 
 ---
